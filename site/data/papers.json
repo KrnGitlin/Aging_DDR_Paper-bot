@@ -1,91 +1,149 @@
 [
   {
-    "id": "pmid:43102071",
-    "title": "Germacrone inhibits the proliferation of leukemia cells by inducing autophagy and apoptosis.",
+    "id": "10.64898/2026.11.12.766055",
+    "title": "EpiState-T for representing epigenetic states across time",
     "authors": [
-      "Shih YH",
-      "Lai KM",
-      "Tseng RH",
-      "Chen YT",
-      "Huang YC"
+      "Choi, J. S.",
+      "Choi, J. I."
     ],
-    "summary": "",
-    "published": "2027-01-01T00:00:00+00:00",
+    "summary": "Epigenetic information is central to cellular identity, aging and rejuvenation. Unlike the relatively stable genomic sequence shared by most somatic cells, epigenetic states vary across cells and time, making their dynamics difficult to reconstruct from sparse experimental measurements. We introduce EpiState-T, the Temporal Epigenetic State Tensor, to represent selected epigenetic states across intervals and distinguish an observed trajectory from the use of a retained record. In a ten-cell simulation, an explicit reader can act on each cells surviving baseline record. Across 500 paired simulations, mean final distance to the cells own baseline was 0.736 with reading disabled, 0.182 with correctly assigned records and 0.402 with reassigned records. These differences follow from the specified reader. We separately applied the observation and transition tensors to 859,151 CpGs measured in three donor-associated fibroblast cultures before, during and after transient reprogramming. Among sites ending within 0.05 methylation units of baseline, 9.75-15.72% had first departed in treated cultures, compared with 5.37-9.91% in matched mock cultures. The intermediate measurement therefore distinguishes paths that an endpoint comparison merges. These are paths of population measurements: the human data do not track individual cells or establish that cells read a historical record. EpiState-T provides an initial mathematical framework for investigating temporal epigenetic information while keeping state representation, observed change and proposed biological mechanisms distinct.",
+    "published": "2026-11-27T00:00:00+00:00",
     "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102071/",
-    "doi": null,
+    "source": "bioRxiv",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.11.12.766055",
+    "doi": "10.64898/2026.11.12.766055",
     "categories": [],
     "keywords_matched": [
-      "\\bApoptosis\\b",
-      "\\bAutophagy\\b"
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b"
     ]
   },
   {
-    "id": "pmid:43102068",
-    "title": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion via the p53/PD‑L1 axis: A study integrating machine learning identification and methapyrilene repurposing.",
+    "id": "10.64898/2026.11.23.768678",
+    "title": "Dynamic Weight Signatures as a Novel Biomarker of Motor Dysfunction in Mouse Models",
     "authors": [
-      "Kang X",
-      "He J",
-      "Yao X",
-      "Zhang X",
-      "Shen B",
-      "Yang J"
+      "Papaneri, A.",
+      "Shoemaker, C. T.",
+      "Saha, S.",
+      "Ghosh, S.",
+      "Cui, G."
     ],
-    "summary": "",
-    "published": "2027-01-01T00:00:00+00:00",
+    "summary": "Motor dysfunction is typically assessed through clinical examination and manual scoring, with gait analysis and accelerometry providing objective measures of subtle abnormalities. The observable 4-6 Hz resting tremor of Parkinsons disease highlights the importance of capturing motor fluctuations at relevant timescales. Using a high-precision industrial weighing module, we tested whether high-frequency weight recordings of freely moving mice could provide a simple, noninvasive means of detecting disease-associated motor abnormalities. Aging MitoPark mice spend more time in non-ambulatory states and exhibit less stable locomotion than healthy controls; however, bradykinesia and shaking can be mitigated by intraperitoneal levodopa. Here we demonstrate that irregular motor activity and tremor-like movements are quantifiable via weight frequency analyses, which permit detection of early symptoms and post-levodopa motor control restoration. This non-invasive approach is less data-intensive than video-based analyses, adaptable for home-cage monitoring, and potentially translatable for clinical or home use for detection of subclinical motor dysfunction.",
+    "published": "2026-11-27T00:00:00+00:00",
     "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102068/",
-    "doi": null,
+    "source": "bioRxiv",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.11.23.768678",
+    "doi": "10.64898/2026.11.23.768678",
     "categories": [],
     "keywords_matched": [
-      "\\bp53\\b"
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b"
     ]
   },
   {
-    "id": "pmid:43102054",
-    "title": "[Retracted] Baicalin alleviates diabetes‑associated cognitive deficits via modulation of mitogen‑activated protein kinase signaling, brain‑derived neurotrophic factor and apoptosis.",
+    "id": "pmid:43107836",
+    "title": "Curcumin Disrupts STAT3-Mediated GSH/GPX4 Defense to Induce Ferroptosis in Acute Myeloid Leukemia.",
     "authors": [
-      "Ma P",
-      "Mao XY",
-      "Li XL",
-      "Ma Y",
-      "Qiao YD",
-      "Liu ZQ",
-      "Zhou HH",
-      "Cao YG"
+      "Wu Z",
+      "Zhang W",
+      "Chen C",
+      "Chen Y",
+      "Luo J",
+      "Wu M",
+      "Yuan Q",
+      "Zhang D",
+      "Liu F",
+      "Zhou L",
+      "Zeng Y",
+      "Xu H"
     ],
     "summary": "",
-    "published": "2027-01-01T00:00:00+00:00",
+    "published": "2026-11-03T00:00:00+00:00",
     "updated": null,
     "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102054/",
-    "doi": null,
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107836/",
+    "doi": "doi: 10.1142/S0192415X26500977",
     "categories": [],
     "keywords_matched": [
-      "\\bApoptosis\\b"
+      "\\bFerroptosis\\b"
     ]
   },
   {
-    "id": "pmid:43102053",
-    "title": "NEK2 knockdown enhances oxaliplatin responsiveness by weakening HIF‑1α/SLC7A11‑dependent GSH/GPX4 antioxidant defense against ferroptosis in gastric cancer cells.",
+    "id": "pmid:43107502",
+    "title": "High-risk Human Papillomavirus in Oral and Oropharyngeal Squamous Cell Carcinoma: A Comparative Analysis of p16 Immunohistochemistry and Human Papillomavirus Deoxyribonucleic Acid Polymerase Chain Reaction.",
     "authors": [
-      "Tou L",
-      "Shi H",
-      "Xu H",
-      "Jiang C",
-      "Wu D",
-      "Sun Z",
-      "Li J",
-      "Yang K",
-      "Zheng J"
+      "Singh MK",
+      "Rastogi S",
+      "Shevra C",
+      "Prakash S"
     ],
     "summary": "",
-    "published": "2027-01-01T00:00:00+00:00",
+    "published": "2026-11-03T00:00:00+00:00",
     "updated": null,
     "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102053/",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107502/",
+    "doi": "doi: 10.4103/aam.aam_978_26",
+    "categories": [],
+    "keywords_matched": [
+      "\\bp16\\b"
+    ]
+  },
+  {
+    "id": "pmid:43107846",
+    "title": "A Mitochondria-Damaging Nanoreactor Leveraging Engineered Glutaminolysis to Potentiate ROS-Based Lung Cancer Therapy.",
+    "authors": [
+      "Ye L",
+      "Zhao Q",
+      "Chen Z",
+      "Wang H",
+      "Zhang W",
+      "Liu X",
+      "Li Y",
+      "Liu Y",
+      "Chen X",
+      "Zhao W",
+      "Zhao L",
+      "Xu K",
+      "Wang X",
+      "He Y"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107846/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bROS\\b"
+    ]
+  },
+  {
+    "id": "pmid:43107826",
+    "title": "Composite Biomimetic Nanoplatform for Multimodal Imaging-Guided Synergistic Ferroptosis and Photothermal Therapy to Augment Immunotherapy.",
+    "authors": [
+      "Zhu X",
+      "Wei H",
+      "Gao L",
+      "Zhang D",
+      "Zhang J",
+      "Li X",
+      "Zhao L",
+      "Liu R",
+      "Qu J",
+      "Sun Q",
+      "Zhang M",
+      "Lv H",
+      "Yang J",
+      "Wang Z",
+      "Zheng Y",
+      "Gong J"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107826/",
     "doi": null,
     "categories": [],
     "keywords_matched": [
@@ -93,74 +151,492 @@
     ]
   },
   {
-    "id": "pmid:43102052",
-    "title": "[Corrigendum] Ginsenoside Rh2 and Rg3 inhibit cell proliferation and induce apoptosis by increasing mitochondrial reactive oxygen species in human leukemia Jurkat cells.",
+    "id": "pmid:43107772",
+    "title": "Ginsenoside Rk1 promotes p65 degradation via USP7 downregulation to suppress NLRP3/Caspase-1/GSDMD-mediated pyroptosis in ethanol-induced acute liver injury.",
     "authors": [
-      "Xia T",
-      "Wang YN",
-      "Zhou CX",
-      "Wu LM",
-      "Liu Y",
-      "Zeng QH",
-      "Zhang XL",
-      "Yao JH",
-      "Wang M",
-      "Fang JP"
+      "Li X",
+      "Zhang S",
+      "Zhang M",
+      "Song W",
+      "Wang R",
+      "Shao J",
+      "Liu W"
     ],
     "summary": "",
-    "published": "2027-01-01T00:00:00+00:00",
+    "published": "2026-11-02T00:00:00+00:00",
     "updated": null,
     "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102052/",
-    "doi": null,
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107772/",
+    "doi": "doi: 10.1538/expanim.26-0116",
     "categories": [],
     "keywords_matched": [
-      "\\bApoptosis\\b",
-      "\\bReactive\\ oxygen\\ species\\b"
+      "\\bPyroptosis\\b"
     ]
   },
   {
-    "id": "10.64898/2026.11.25.768879",
-    "title": "Evaluation of the Biological Effects and Specificity of the Novel Dihydroceramide Desaturase 1 inhibitor PR280 and its analogues",
+    "id": "pmid:43107687",
+    "title": "mTOR Inhibitor-Based Immunosuppression Is Associated with Lower Parathyroid Hormone Levels in Kidney Transplant Recipients: A Multinational Database Analysis and Longitudinal Single-Center Study.",
     "authors": [
-      "Peperno, D. M.",
-      "Romero Garcia, H. R.",
-      "Campanella, C. N.",
-      "Medatwal, N.",
-      "Rivero, P.",
-      "Diaz, Y.",
-      "Matheu, M. I.",
-      "Clarke, C. J."
+      "Lein Y",
+      "Ben-Dov IZ",
+      "Tzukert K"
     ],
-    "summary": "Emerging evidence suggests that dihydroceramide desaturase (DES1) plays key roles in many cellular biologies and pathologies, underscoring a need for DES1 inhibitors, both as research tools and potential therapeutic agents. In this study, we have evaluated the recently reported novel DES1 inhibitor PR280 and its newly synthesized analog PR280b. We find that while both compounds are potent in vitro and in situ DES1 inhibitors, they induced broader changes in cellular sphingolipids, most notably increased ceramide levels, that go beyond DES1 inhibition and had modest effects on DES1-driven biologies including anchorage-independent survival, apoptosis, and autophagy. Overall, although this limits the direct utility of PR280 as a specific DES1 inhibitor, this highlights the potential of this scaffold for further inhibitor development aimed at maintaining the DES1 inhibitory activity while reducing off-target effects.",
-    "published": "2026-11-26T00:00:00+00:00",
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
     "updated": null,
-    "source": "bioRxiv",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.11.25.768879",
-    "doi": "10.64898/2026.11.25.768879",
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107687/",
+    "doi": null,
     "categories": [],
     "keywords_matched": [
-      "\\bApoptosis\\b",
+      "\\bmTOR\\b"
+    ]
+  },
+  {
+    "id": "pmid:43107651",
+    "title": "Unraveling the longitudinal dynamics of depressive symptoms and cognitive function in aging: insights from temporal network analysis.",
+    "authors": [
+      "Lu ZZ"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107651/",
+    "doi": "doi: 10.1080/13607863.2026.2767771",
+    "categories": [],
+    "keywords_matched": [
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b"
+    ]
+  },
+  {
+    "id": "pmid:43107596",
+    "title": "USP14: an emerging regulator of proteostasis-associated aging and related diseases.",
+    "authors": [
+      "Na S",
+      "Hyun S"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107596/",
+    "doi": "doi: 10.1007/s13258-026-01825-0",
+    "categories": [],
+    "keywords_matched": [
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b"
+    ]
+  },
+  {
+    "id": "pmid:43107541",
+    "title": "Streptococcus equi subsp. zooepidemicus Infection is Associated with Pyroptosis-Related Inflammatory Responses in Mouse Spleen.",
+    "authors": [
+      "Xie H",
+      "Liu Y",
+      "Wang Y",
+      "Sun Q",
+      "Deng Z",
+      "Li Y",
+      "Li S",
+      "Liao J",
+      "Huang F",
+      "Fu Q"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107541/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bPyroptosis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43107536",
+    "title": "Cardiovascular health across the female lifespan: key factors for risk prediction, prevention, and ensuring healthy aging.",
+    "authors": [
+      "Mattioli AV",
+      "Renda G",
+      "Ferri C",
+      "Corsini A",
+      "Gallina S",
+      "Borghi C"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107536/",
+    "doi": "doi: 10.1080/14779072.2026.2770344",
+    "categories": [],
+    "keywords_matched": [
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106683",
+    "title": "Carbon Radical Cascades Enable Iron-Independent Ferroptosis for Overcoming Tumor Adaptive Resistance.",
+    "authors": [
+      "Ying L",
+      "Lu Y",
+      "Chen C",
+      "Li K",
+      "He Y",
+      "Wu F",
+      "Li H",
+      "Liu Z",
+      "Wang A",
+      "Feng Y",
+      "Li W",
+      "Zhao P",
+      "Bu W",
+      "He X"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106683/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bFerroptosis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106658",
+    "title": "Rosiglitazone enhances the response of MKN-45/Sor cells to sorafenib by reducing cellular glycolysis via inhibition of the AMPK/LDHA pathway.",
+    "authors": [
+      "Wang Z",
+      "Yang Y",
+      "Liu Z",
+      "Li C",
+      "Li B",
+      "Wang F",
+      "Zhu J",
+      "Jiang J",
+      "Liu J"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106658/",
+    "doi": "doi: 10.1007/s11626-026-01267-8",
+    "categories": [],
+    "keywords_matched": [
+      "\\bAMPK\\b",
+      "\\bGlycolysis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106640",
+    "title": "Bis(monoacylglycero)phosphate remodeling in ageing: molecular species, lysosomal adaptation and functional consequences.",
+    "authors": [
+      "Zhang C",
+      "Zhao B",
+      "Wang Q",
+      "Zhang J"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106640/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106578",
+    "title": "Mitochondria-Confined Molecular Assembly Initiates Ferroptosis Without Acquired Resistance.",
+    "authors": [
+      "Li Y",
+      "Wu Y",
+      "Zuo Y",
+      "Dong Y",
+      "Mu Z",
+      "Yuan Y",
+      "Jin M",
+      "Feng M",
+      "Tan Y",
+      "Chen W",
+      "Wang X",
+      "Zuo J",
+      "Sun S",
+      "Liang H"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106578/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bFerroptosis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106568",
+    "title": "The Near Telomere-to-Telomere Genome Assembly of Wild Passion Fruit Reveals the Genetic Mechanism Underlying Strong Stem Rot Resistance.",
+    "authors": [
+      "Liang F",
+      "Yu W",
+      "He Q",
+      "Jiang W",
+      "Zhang H",
+      "Wei C",
+      "Fang T",
+      "Li Y",
+      "Du H",
+      "Zeng L"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106568/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bTelomere\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106557",
+    "title": "A Dual-Targeting Biomimetic Nanoplatform Disrupts Bone Metastasis Vicious Cycle via NIR-II Photothermal-Amplified Ferroptosis and Synergistic Immunotherapy.",
+    "authors": [
+      "Liu S",
+      "Zeng L",
+      "Wang K",
+      "Zhang Y",
+      "Zeng F",
+      "Chen Y",
+      "Xue Y",
+      "Chen X",
+      "Li J",
+      "Lin L"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106557/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bFerroptosis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106556",
+    "title": "Pulmonary Microbiota-Derived Lipopolysaccharide Exacerbates Silica-Induced Pulmonary Fibrosis Through Influencing AT2 Senescence Driven by Glutamine Metabolism.",
+    "authors": [
+      "Huo C",
+      "Jiao X",
+      "Zeng X",
+      "Zhang J",
+      "Li J",
+      "Wang Y",
+      "Wang Y",
+      "Zhu Z",
+      "Tian L"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106556/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bSenescence\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106501",
+    "title": "Adaptive glycolysis buffers skeletal muscle insulin action against mitochondrial dysfunction.",
+    "authors": [
+      "Cutler HB",
+      "Cooke KC",
+      "Marian OC",
+      "Yap LE",
+      "Don AS",
+      "Madsen S",
+      "Judge S",
+      "Lambert A",
+      "Torta F",
+      "Gao L",
+      "Masson SWC",
+      "Burchfield JG",
+      "Fuller OK",
+      "Lazarou M",
+      "Uoselis L",
+      "Formosa LE",
+      "Ryan MT",
+      "Stöckli J",
+      "Rae J",
+      "Parton RG",
+      "James DE",
+      "Diaz-Vegas A"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106501/",
+    "doi": "doi: 10.1016/j.celrep.2026.118385",
+    "categories": [],
+    "keywords_matched": [
+      "\\bMitochondrial\\ dysfunction\\b",
+      "\\bGlycolysis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106497",
+    "title": "The pro-oncogenic non-canonical activity of nuclear PGK1 orchestrates glycolysis and tumor malignancy.",
+    "authors": [
+      "Shangguan X",
+      "Yang C",
+      "Zhan H",
+      "Wang Q",
+      "Chen Y",
+      "Yu M",
+      "Ma Z",
+      "Liu C",
+      "Qian C",
+      "Han B"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106497/",
+    "doi": "doi: 10.1016/j.celrep.2026.118416",
+    "categories": [],
+    "keywords_matched": [
+      "\\bGlycolysis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106375",
+    "title": "STING-dependent Mitochondrial Calcium Overload and GPX4 Autophagy Mediate SELENOK-Silence-induced Ferroptosis in Chicken Embryo Kidney Cells.",
+    "authors": [
+      "Yang J",
+      "Chang HL",
+      "Lu YY",
+      "Li XR",
+      "He GZ",
+      "Fan RF"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106375/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bFerroptosis\\b",
       "\\bAutophagy\\b"
     ]
   },
   {
-    "id": "10.64898/2026.11.23.768745",
-    "title": "Interferon regulatory factor 6 drives hepatocyte redifferentiation during progenitor-driven liver regeneration in zebrafish",
+    "id": "pmid:43106365",
+    "title": "The PERK/CREB3-CHOP-Puma axis mediates apoptosis induced by sustained Golgi stress.",
     "authors": [
-      "Choi, T.-Y.",
-      "Kim, N.",
-      "Lee, S."
+      "Komiya K",
+      "Honda S",
+      "Arakawa S",
+      "Torii S",
+      "Shimizu S"
     ],
-    "summary": "Severe liver injury induces biliary epithelial cells to dedifferentiate into proliferative hepatoblast-like liver progenitor cells (LPCs), which subsequently redifferentiate into mature hepatocytes; however, the intrinsic transcriptional regulators coordinating the exit from this progenitor state remain unclear. Here, we show that interferon regulatory factor 6 (irf6) is required for LPC redifferentiation during biliary-driven liver regeneration in zebrafish. By uncoupling maternal and zygotic functions in irf6 mutants, we found that zygotic irf6 is dispensable for primary liver organogenesis, whereas its loss significantly impairs hepatic mass recovery following hepatocyte ablation, coinciding with sustained hepatic irf6 induction. Using a dual-fluorescent Notch reporter, Tg(Tp1:VenusPEST);Tg(Tp1:H2BmCherry): where Notch attenuation (Venusweak/mCherry+) marks hepatocyte redifferentiation, we found that irf6 is dispensable for generating Prox1+ LPCs. Instead, irf6-deficient transitioning cells expressing Hnf4a; and betaine-homocysteine S-methyltransferase accumulate in a high-Notch (Venusstrong/mCherry+) state and fail to efficiently transition into the Notch-attenuated (Venusweak/mCherry+) state. Crucially, in vivo signaling analyses demonstrated that irf6 loss does not directly alter NF-kB or Wnt/beta-catenin activity within Notch-responsive LPCs, but selectively reduces NF-kB-active regenerating hepatocytes (CFP+/EGFP+) as a downstream consequence of impaired LPC-to-hepatocyte redifferentiation. Collectively, these findings indicate that irf6 promotes hepatocyte redifferentiation by facilitating Notch signal attenuation during liver regeneration.",
-    "published": "2026-11-26T00:00:00+00:00",
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
     "updated": null,
-    "source": "bioRxiv",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.11.23.768745",
-    "doi": "10.64898/2026.11.23.768745",
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106365/",
+    "doi": null,
     "categories": [],
     "keywords_matched": [
-      "\\bNF\\-kB\\b"
+      "\\bApoptosis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106359",
+    "title": "Zinc-α2-Glycoprotein Dysregulation Accompanies Oxidative Stress and Trace-Element Imbalance in Occupationally Exposed Infertile Men.",
+    "authors": [
+      "P MK",
+      "R P",
+      "R B"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106359/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bOxidative\\ stress\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106355",
+    "title": "Chidamide restrains epithelial ovarian cancer progression via the p21/CDK4 axis in a largely p53-dispensable manner.",
+    "authors": [
+      "Xu X",
+      "Zhao J",
+      "Fan X",
+      "Shao G",
+      "Li T",
+      "Li X",
+      "Wei X",
+      "Liu P",
+      "Mao H"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106355/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bp53\\b",
+      "\\bp21\\b"
+    ]
+  },
+  {
+    "id": "pmid:43106296",
+    "title": "Correction to: Bifidobacterium longum engineered with artificial enzymes alleviates high-altitude colitis via inhibition of GPD2-dependent ferroptosis.",
+    "authors": [
+      "Yuan W",
+      "Yan F",
+      "Yang L",
+      "Yang Y",
+      "Chen C",
+      "Wu S",
+      "Cui D"
+    ],
+    "summary": "",
+    "published": "2026-11-02T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43106296/",
+    "doi": "doi: 10.1007/s00709-026-02302-x",
+    "categories": [],
+    "keywords_matched": [
+      "\\bFerroptosis\\b"
     ]
   },
   {
@@ -253,7 +729,7 @@
     "updated": null,
     "source": "PubMed",
     "link": "https://pubmed.ncbi.nlm.nih.gov/43104211/",
-    "doi": null,
+    "doi": "doi: 10.1007/s12011-026-05428-4",
     "categories": [],
     "keywords_matched": [
       "\\b(?:aging|ageing)\\b",
@@ -325,24 +801,6 @@
     "categories": [],
     "keywords_matched": [
       "\\bSenescence\\b"
-    ]
-  },
-  {
-    "id": "pmid:43104104",
-    "title": "Chromosome 'glue' could boost fertility by stabilizing ageing eggs.",
-    "authors": [
-      "Basu M"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43104104/",
-    "doi": "doi: 10.1038/d41586-026-03874-7",
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
     ]
   },
   {
@@ -864,33 +1322,6 @@
     ]
   },
   {
-    "id": "pmid:43103266",
-    "title": "Hepatic FFAR2 mitigates high-fat/high-fructose diet-elicited MASLD via AMPK signaling.",
-    "authors": [
-      "Liao X",
-      "Liang Y",
-      "Qin T",
-      "Li J",
-      "Li X",
-      "Chen L",
-      "Li Y",
-      "Zhang C",
-      "Liu T",
-      "Zeng S",
-      "Zhou C"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43103266/",
-    "doi": "doi: 10.1016/j.tice.2026.104190",
-    "categories": [],
-    "keywords_matched": [
-      "\\bAMPK\\b"
-    ]
-  },
-  {
     "id": "pmid:43103181",
     "title": "Corrigendum to \"D(+)-raffinose pentahydrate induces senescence in glioblastoma cells by upregulating P21 expression\" [Chem. Biol. Interact. 441 (2027) 112422].",
     "authors": [
@@ -937,53 +1368,6 @@
     "categories": [],
     "keywords_matched": [
       "\\bFerroptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43103056",
-    "title": "POSTN in pulmonary arterial hypertension: Exploring its regulatory mechanism on endothelial cell iron levels, oxidative stress, and EndMT.",
-    "authors": [
-      "Hang L",
-      "Feng N",
-      "Pang M",
-      "Wang F",
-      "Wang Z",
-      "Liu Z",
-      "Liu Y",
-      "Hou P",
-      "Song X",
-      "Peng Y",
-      "Xiang R"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43103056/",
-    "doi": "doi: 10.1016/j.prp.2026.156763",
-    "categories": [],
-    "keywords_matched": [
-      "\\bOxidative\\ stress\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102992",
-    "title": "Macrophages in aging and sepsis: Emerging insights and therapeutics.",
-    "authors": [
-      "Lin Y",
-      "Yang Z",
-      "Yan J"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102992/",
-    "doi": "doi: 10.1097/CM9.0000000000004245",
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
     ]
   },
   {
@@ -1045,388 +1429,21 @@
     ]
   },
   {
-    "id": "pmid:43102892",
-    "title": "Omega-3 polyunsaturated fatty acids in brain aging and dementia: an update on the evidence from recent observational studies and clinical trials.",
+    "id": "pmid:43107293",
+    "title": "Artificial Intelligence-Personalized Skincare Regimen for Skin Aging: A 12-Week Clinical Study.",
     "authors": [
-      "Dyall SC",
-      "Plourde M"
+      "Thompson NS",
+      "Hino PD",
+      "Bhardwaj V",
+      "Harth O",
+      "Harth Y"
     ],
     "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
+    "published": "2026-01-01T00:00:00+00:00",
     "updated": null,
     "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102892/",
-    "doi": "doi: 10.1097/MCO.0000000000001270",
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102874",
-    "title": "CRYAB drives ER-mitochondria crosstalk to escape therapy-induced senescence in lung cancer brain metastases.",
-    "authors": [
-      "Chen L",
-      "Qian Y",
-      "Xu Z",
-      "Feng Y",
-      "Gao Z",
-      "Li R",
-      "Hu Q",
-      "Zhang Y",
-      "Wang Z",
-      "Lu Y",
-      "Dong G",
-      "Wang H",
-      "Jiang F"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102874/",
-    "doi": "doi: 10.1016/j.celrep.2026.118395",
-    "categories": [],
-    "keywords_matched": [
-      "\\bSenescence\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102832",
-    "title": "Phytochemical profile via gC-MS and anti-ulcerogenic effects of verbascum laetum in vivo: modulation of oxidative stress, inflammation, and apoptosis.",
-    "authors": [
-      "Abdul-Aziz Ahmed K",
-      "Khaled Abud-Sini M",
-      "Ismael A",
-      "Jawdat Jaffar H",
-      "S El-Sayyad G",
-      "Jabbar AAJ",
-      "Alsharif HI",
-      "Tayeb RA",
-      "Al Solami A",
-      "Alqaisi KM",
-      "Salem Alqiasi T"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102832/",
-    "doi": "doi: 10.1080/14786419.2026.2748475",
-    "categories": [],
-    "keywords_matched": [
-      "\\bApoptosis\\b",
-      "\\bOxidative\\ stress\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102810",
-    "title": "Understanding the impact of the European Academy of Medicine of Ageing as it enters its 31st year: a survey study.",
-    "authors": [
-      "Vankova H",
-      "Duval G",
-      "Ihle-Hansen H",
-      "Welch C",
-      "Singler K",
-      "Gordon AL"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102810/",
-    "doi": "doi: 10.1007/s41999-026-01634-4",
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102808",
-    "title": "Leukocyte composition change persists through within-person differencing in ten-year blood methylation measures of aging.",
-    "authors": [
-      "Scheer F"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102808/",
-    "doi": "doi: 10.1007/s11357-026-02672-3",
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102700",
-    "title": "Protective effects of p-coumaric acid against lead acetate-induced testicular tissue injury in rats: associations with oxidative stress, inflammation, apoptosis, and altered testicular kisspeptin-1/GnRH protein abundance.",
-    "authors": [
-      "Zinalabdin DS",
-      "Çelebi F",
-      "Bolat M",
-      "Bolat İ",
-      "Warda M"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102700/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bApoptosis\\b",
-      "\\bOxidative\\ stress\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102691",
-    "title": "Benzisoxazole-estradiol chimeras selectively eliminate drug-sensitive and multidrug-resistant cancer cells through ER stress and mitochondrial apoptosis.",
-    "authors": [
-      "Papp B",
-      "Nagy FI",
-      "Árva H",
-      "Huliák I",
-      "Kovács F",
-      "Szabó MR",
-      "Csont T",
-      "Frank É",
-      "Kiricsi M"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102691/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bApoptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102690",
-    "title": "Targeting organelle dysfunction in osteoarthritis: the mitochondria-endoplasmic reticulum-ferroptosis axis and emerging therapeutics.",
-    "authors": [
-      "Zhan Y",
-      "Liu J",
-      "Liu W",
-      "Zhao R",
-      "Ma D",
-      "Yin H",
-      "Zhao J"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102690/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bFerroptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102686",
-    "title": "Microplastic-induced female reproductive toxicity: involvement of oxidative stress, inflammation, and gut dysbiosis.",
-    "authors": [
-      "Idris A",
-      "Giribabu N",
-      "Salleh N"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102686/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bOxidative\\ stress\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102674",
-    "title": "DRD2-SSTR2 signaling crosstalk promotes apoptosis and suppresses tumor-like phenotypes in prolactinoma cells.",
-    "authors": [
-      "Wang L",
-      "Zhang H"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102674/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bApoptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102662",
-    "title": "Polysialylation of neural cell adhesion molecules: key to maintenance of synaptic plasticity in aging brain and neurodegeneration.",
-    "authors": [
-      "Imiruaye OE",
-      "Deguzman MC",
-      "Paco K",
-      "Han D",
-      "Ray A",
-      "Bhattacharya S"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102662/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102660",
-    "title": "CDH1-i2-miR-2 - Identification and functional characterization of an intronic microRNA inducing cell cycle arrest and apoptosis.",
-    "authors": [
-      "Badakhshan R",
-      "Gharbi S",
-      "Ferdosian F",
-      "Rousta F",
-      "Dabiri S",
-      "Korsching E"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102660/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bApoptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102653",
-    "title": "Ageing-driven proteome stoichiometry failure in neurodegeneration: protein-complex imbalance, translational stress, cell-state vulnerability, and therapeutic opportunities.",
-    "authors": [
-      "Khan A",
-      "Mostafa HM",
-      "Alhuthali HM",
-      "Alzahrani S",
-      "Rehman ZU",
-      "Alanazi AH",
-      "Alenezi BT",
-      "Imran M"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102653/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102610",
-    "title": "Impact of cannabidiol on inflammatory and oxidative stress-related mechanisms in experimental breast cancer: a comprehensive review.",
-    "authors": [
-      "Shadab A",
-      "Tiwari R",
-      "Ahmad U"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102610/",
-    "doi": "doi: 10.1007/s00210-026-06096-w",
-    "categories": [],
-    "keywords_matched": [
-      "\\bOxidative\\ stress\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102606",
-    "title": "Relative tracer delivery from [(18)F]MK6240 PET imaging as a perfusion-sensitive biomarker across aging and clinically defined cognitive impairment.",
-    "authors": [
-      "Dhaynaut M",
-      "Lois C",
-      "Bueichekú E",
-      "Sepulcre J",
-      "Chemli Y",
-      "Thibault E",
-      "Toyonaga T",
-      "Tiss A",
-      "Fu JF",
-      "Price JC",
-      "Johnson KA",
-      "Fakhri GE",
-      "Normandin MD",
-      "Guehl NJ"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102606/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102565",
-    "title": "Quercetin capped gold nanoparticles mitigate doxorubicin induced oxidative stress in H9c2 cardiomyoblasts.",
-    "authors": [
-      "Swanepoel T",
-      "Sishi B",
-      "Rambharose S"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102565/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bOxidative\\ stress\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102119",
-    "title": "Proteoglycans and Glycosaminoglycans in Aging: A Narrative Review.",
-    "authors": [
-      "Blackman KS",
-      "Milne LK",
-      "Srivastava AM",
-      "Holyland IL",
-      "Ajayakumar AAD",
-      "Hasan W",
-      "Merry CLR",
-      "Hook AL",
-      "Hippensteel JA"
-    ],
-    "summary": "",
-    "published": "2026-11-02T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102119/",
-    "doi": "doi: 10.1369/00221554261506381",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43107293/",
+    "doi": "doi: 10.7759/cureus.120329",
     "categories": [],
     "keywords_matched": [
       "\\b(?:aging|ageing)\\b",
@@ -1477,48 +1494,6 @@
     "categories": [],
     "keywords_matched": [
       "\\bSenescence\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102612",
-    "title": "Prevention of cardiovascular disease to improve healthy aging and longevity.",
-    "authors": [
-      "Halle M"
-    ],
-    "summary": "",
-    "published": "2026-01-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102612/",
-    "doi": "doi: 10.1007/s00059-026-05402-9",
-    "categories": [],
-    "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43102058",
-    "title": "FOXJ1 promotes cell proliferation and tumor growth in lung adenocarcinoma by regulating PRKAA1 expression and stimulating the PI3K/Akt/mTOR pathway.",
-    "authors": [
-      "Guo L",
-      "Guan C",
-      "Wu C",
-      "Wang S",
-      "Huang C",
-      "Yang Y",
-      "Gao X",
-      "Wang Q"
-    ],
-    "summary": "",
-    "published": "2026-01-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43102058/",
-    "doi": null,
-    "categories": [],
-    "keywords_matched": [
-      "\\bmTOR\\b"
     ]
   }
 ]
