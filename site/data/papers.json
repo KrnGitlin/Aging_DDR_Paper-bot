@@ -120,34 +120,6 @@
     ]
   },
   {
-    "id": "pmid:43208118",
-    "title": "Staphylococcus epidermidis-Derived Metabolites Alleviate Skin Photoaging by Activating GPR109A-AMPK Signaling to Improve Mitochondrial Dysfunction.",
-    "authors": [
-      "Liu Q",
-      "Lei Y",
-      "Zhang B",
-      "Jiang W",
-      "Zhou W",
-      "Xin Y",
-      "Liu M",
-      "Gao C",
-      "Wu H",
-      "Zhao M",
-      "Lu Q"
-    ],
-    "summary": "",
-    "published": "2027-01-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43208118/",
-    "doi": "doi: 10.1002/mco2.71213",
-    "categories": [],
-    "keywords_matched": [
-      "\\bAMPK\\b",
-      "\\bMitochondrial\\ dysfunction\\b"
-    ]
-  },
-  {
     "id": "doi:10.26434/chemrxiv.15014358/v1",
     "title": "Chemotranscriptomic-guided design of flavin-based RNA-degrading chimeras targeting telomerase RNA component (TERC)",
     "authors": [
@@ -168,24 +140,59 @@
     ]
   },
   {
-    "id": "10.64898/2026.12.14.773941",
-    "title": "Characterization and application of nrf2 mutants and redox sensors to study oxidative stress in retinal photoreceptors",
+    "id": "10.64898/2025.12.20.695703",
+    "title": "Orphan Non-Coding RNAs Drive Tumorigenesis and Enable Pre-Diagnostic Detection in HPV-Negative Head and Neck Cancer",
     "authors": [
-      "Sullivan, A. R.",
-      "Clark, E. M.",
-      "Link, B. A."
+      "Nguyen, H. C. B.",
+      "Li, L.",
+      "Karimzadeh, M.",
+      "Ghanam, J.",
+      "Wang, J.",
+      "Al Inaya, Y.",
+      "Lumaj, G.",
+      "Hormozdiari, F.",
+      "Alipanahi, B.",
+      "Feng, A. L.",
+      "Richmon, J. D.",
+      "Deschler, D. G.",
+      "Varvares, M. A.",
+      "Faden, D. L.",
+      "Lin, D. T.",
+      "Goodarzi, H."
     ],
-    "summary": "Oxidative stress has been identified as a factor in various retinal degenerations. Nrf2, an antioxidant transcriptional regulator, has been highlighted as an attractive therapeutic for alleviating oxidative stress within the retina. However, knowledge of specific oxidative stress response mechanisms involved in photoreceptor redox homeostasis is limited. In this study we established zebrafish nrf2b and nrf2a; nrf2b double mutants and developed redox biosensor lines, roGFP2-Orp1 and Grx1-roGFP2, in rod and cone photoreceptors. The nrf2b and nrf2a; nrf2b double mutants showed light-sensitive and age-dependent photoreceptor degeneration. Using the redox biosensors, rod and cone photoreceptors displayed divergent temporal and dose-dependent responses to oxidative stress conditions. Finally, these tools were applied to a cone photoreceptor degenerative disease model, pde6c mutants, and identified an nrf2-dependent elevated oxidative state in cones and exacerbated loss of photoreceptors. Overall, the tools and results of this study provide new, effective strategies to study oxidative stress within zebrafish rod and cone photoreceptors during normal aging and in disease models.",
-    "published": "2026-12-16T00:00:00+00:00",
+    "summary": "HPV-negative head and neck squamous cell carcinoma (HNSCC) lacks reliable biomarkers for early detection and molecular stratification. We recently described orphan non-coding RNAs (oncRNAs) as a class of cancer-emergent small RNAs that arise from cryptic promoters largely silent in normal tissues. Here, we define the comprehensive landscape of oncRNAs in HNSCC. Using TCGA and CPTAC-3 data, we demonstrate that these transcripts are not only tumor-specific but provide digital fingerprints that accurately stratify tumors by anatomical site. Moving from association to function, we investigated whether these emergent transcripts actively drive tumorigenesis. We focused on oncRNA64585, a transcript highly enriched in oral cavity tumors and associated with tumor progression. Its depletion significantly impaired proliferation in vitro and suppressed tumor growth in syngeneic murine models. Mechanistically, transcriptomic and chromatin accessibility profiling revealed that oncRNA64585 regulates transcriptional programs governing cell cycle progression and apoptosis through interaction with the Polycomb Repressive Complex 2 (PRC2). Finally, we demonstrate the clinical utility of these signatures: oncRNA profiles in plasma predicted oral cavity cancer with >90% accuracy up to four years prior to clinical diagnosis. These findings establish oncRNAs as active drivers of HNSCC biology and potent tools for early detection and therapeutic targeting.",
+    "published": "2026-12-17T00:00:00+00:00",
     "updated": null,
     "source": "bioRxiv",
-    "link": "https://www.biorxiv.org/content/10.64898/2026.12.14.773941",
-    "doi": "10.64898/2026.12.14.773941",
+    "link": "https://www.biorxiv.org/content/10.64898/2025.12.20.695703",
+    "doi": "10.64898/2025.12.20.695703",
     "categories": [],
     "keywords_matched": [
-      "\\b(?:aging|ageing)\\b",
-      "\\b(?:aging|ageing)\\b",
-      "\\bOxidative\\ stress\\b"
+      "\\bApoptosis\\b"
+    ]
+  },
+  {
+    "id": "10.64898/2026.04.26.720961",
+    "title": "Prenatal THC exposure disrupts mitochondrial respiratory programs and medium spiny neuron maturation trajectories in the nucleus accumbens",
+    "authors": [
+      "Chen, Z.",
+      "Chen, W.",
+      "Lee, Y. S.",
+      "Jones, W.",
+      "Goetzl, L.",
+      "Thomas, J. D.",
+      "Dong, Y.",
+      "Wang, C."
+    ],
+    "summary": "Prenatal cannabis exposure (PCE) is increasingly prevalent and has been associated with adverse neurodevelopmental outcomes, yet its molecular impact on brain reward circuitry remains poorly defined. Here, we investigated transcriptional and epigenomic alterations in the nucleus accumbens (NAc) following prenatal {Delta}9-tetrahydrocannabinol (THC) exposure in a rat model using snRNA-seq, snATAC-seq, and mitochondrial respiration assays. PCE markedly suppressed the expression of genes involved in mitochondrial oxidative phosphorylation (OXPHOS) in the NAc at postnatal day 24 (P24), accompanied by significantly reduced Complex I- and IV-dependent respiration, providing functional evidence of mitochondrial impairment. These changes coincided with alterations in ribosomal and proteasomal pathways regulating protein homeostasis in NAc medium spiny neurons (MSNs). Integrative transcriptomic and chromatin accessibility analyses implicated NRF1- and YY2-mediated transcriptional regulation of genes involved in mitochondrial respiration and protein homeostasis. Gene module scoring and pseudotime trajectory analyses revealed transcriptional signatures of delayed MSN maturation associated with suppression of mitochondrial respiratory gene programs. Moreover, an acute THC challenge in male PCE offspring at P24 further exacerbated the suppression of mitochondrial OXPHOS and MSN maturation-associated gene programs. Together, these findings establish a transcriptional and epigenetic framework linking PCE to mitochondrial dysfunction, disrupted protein homeostasis, and impaired MSN maturation, providing mechanistic insights into how PCE disrupts reward-circuit development.",
+    "published": "2026-12-17T00:00:00+00:00",
+    "updated": null,
+    "source": "bioRxiv",
+    "link": "https://www.biorxiv.org/content/10.64898/2026.04.26.720961",
+    "doi": "10.64898/2026.04.26.720961",
+    "categories": [],
+    "keywords_matched": [
+      "\\bMitochondrial\\ dysfunction\\b"
     ]
   },
   {
@@ -210,6 +217,171 @@
     "categories": [],
     "keywords_matched": [
       "\\bTelomere\\b"
+    ]
+  },
+  {
+    "id": "pmid:43213297",
+    "title": "A regulatory triad of AtMYBL3, GLK1, and ORE1 integrates chloroplast function with transcriptional control of leaf senescence.",
+    "authors": [
+      "Jeong U",
+      "Choi H",
+      "Oh H",
+      "Kim Y",
+      "Jeong J",
+      "Park S",
+      "Kim S",
+      "Hyeon DY",
+      "Park H",
+      "Yoon YS",
+      "Shamamedov D",
+      "Kim J",
+      "Hwang D",
+      "Park YI",
+      "Lee JC",
+      "Kwak JM",
+      "Woo HR"
+    ],
+    "summary": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43213297/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bSenescence\\b"
+    ]
+  },
+  {
+    "id": "pmid:43213231",
+    "title": "Gasdermin signaling beyond pyroptosis in MASH-Associated hepatocellular carcinoma: stellate-myeloid crosstalk and immunotherapy resistance.",
+    "authors": [
+      "Al Khatib AO",
+      "Kholmurodov I",
+      "Tursunov O",
+      "Jbar RM",
+      "Jamuna KV",
+      "Maharana L",
+      "Bainsal N",
+      "Singhal D"
+    ],
+    "summary": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43213231/",
+    "doi": "doi: 10.1080/1750743X.2026.2776900",
+    "categories": [],
+    "keywords_matched": [
+      "\\bPyroptosis\\b"
+    ]
+  },
+  {
+    "id": "pmid:43212803",
+    "title": "Sex Differences in the Role of Telomere Length and Vascular Aging.",
+    "authors": [
+      "Kehmeier MN",
+      "DuBose L",
+      "Babcock M",
+      "Hildreth K",
+      "Moreau KL"
+    ],
+    "summary": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43212803/",
+    "doi": "doi: 10.1152/japplphysiol.90246.2026",
+    "categories": [],
+    "keywords_matched": [
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b",
+      "\\bTelomere\\b"
+    ]
+  },
+  {
+    "id": "pmid:43212753",
+    "title": "Fat Grafting to the Eyebrow-Upper Eyelid Complex: Revisiting the Aging Upper Eye Through Highlights, Shadows, and Ambient Occlusion.",
+    "authors": [
+      "Chiang H",
+      "Glasgold RA"
+    ],
+    "summary": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43212753/",
+    "doi": "doi: 10.1177/26893614261514923",
+    "categories": [],
+    "keywords_matched": [
+      "\\b(?:aging|ageing)\\b",
+      "\\b(?:aging|ageing)\\b"
+    ]
+  },
+  {
+    "id": "pmid:43212667",
+    "title": "Protective Influence of Syzygium aromaticum (Cloves) on Copper Sulfate-Induced Oxidative Stress and Multi-Organ Dysfunction in Male Wistar Rats.",
+    "authors": [
+      "Taiwo OA",
+      "Osoniyi O",
+      "Anamelechi JP",
+      "Akomolafe VO",
+      "Ajana M",
+      "Owolabi P",
+      "Igboeli M",
+      "Odunuga B",
+      "Leigh O",
+      "Adigun TO",
+      "Farombi EO"
+    ],
+    "summary": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43212667/",
+    "doi": "doi: 10.1002/tox.70221",
+    "categories": [],
+    "keywords_matched": [
+      "\\bOxidative\\ stress\\b"
+    ]
+  },
+  {
+    "id": "pmid:43212429",
+    "title": "p53's social network.",
+    "authors": [
+      "Aylon Y",
+      "Prives C",
+      "Oren M"
+    ],
+    "summary": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43212429/",
+    "doi": "doi: 10.1002/1878-0261.70363",
+    "categories": [],
+    "keywords_matched": [
+      "\\bp53\\b"
+    ]
+  },
+  {
+    "id": "pmid:43212328",
+    "title": "METTL4-mediated m6A regulation of the miR-22-3p/NLRP3 axis drives neuronal pyroptosis after traumatic brain injury.",
+    "authors": [
+      "Zhu J",
+      "Chen F",
+      "Dong D",
+      "Zhu L"
+    ],
+    "summary": "",
+    "published": "2026-12-01T00:00:00+00:00",
+    "updated": null,
+    "source": "PubMed",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43212328/",
+    "doi": null,
+    "categories": [],
+    "keywords_matched": [
+      "\\bPyroptosis\\b"
     ]
   },
   {
@@ -717,30 +889,6 @@
     ]
   },
   {
-    "id": "pmid:43211449",
-    "title": "Multifunctional layered double hydroxide for microwave-enhanced chemodynamic therapy via glutathione depletion and reactive oxygen species/nitric oxide amplification.",
-    "authors": [
-      "Tian C",
-      "Wu Q",
-      "Chen Z",
-      "Tan L",
-      "Fu C",
-      "Ren X",
-      "Zhang J",
-      "Meng X"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43211449/",
-    "doi": "doi: 10.1016/j.jcis.2026.142222",
-    "categories": [],
-    "keywords_matched": [
-      "\\bReactive\\ oxygen\\ species\\b"
-    ]
-  },
-  {
     "id": "pmid:43211386",
     "title": "Effects of thermal aging and chemical pre-treatment on volatile organic compound emission profiles from recycled tire rubber.",
     "authors": [
@@ -870,153 +1018,6 @@
       "\\bAutophagy\\b",
       "\\bmTOR\\b",
       "\\bOxidative\\ stress\\b"
-    ]
-  },
-  {
-    "id": "pmid:43211250",
-    "title": "NLRP3-mediated pyroptosis in ovarian disorders: Mechanisms and immunological implications.",
-    "authors": [
-      "Yu L",
-      "Qin Z",
-      "Zhao H",
-      "Gao M",
-      "Han Y",
-      "Han Y",
-      "Zhang Y"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43211250/",
-    "doi": "doi: 10.1016/j.jri.2026.105180",
-    "categories": [],
-    "keywords_matched": [
-      "\\bPyroptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43211226",
-    "title": "Jingqianshu granules protect amygdala neurons against ferroptosis-like injury through Notoginsenoside Fe-mediated ESR1 signaling in PMDD-like rats.",
-    "authors": [
-      "Zhang Z",
-      "Cheng M",
-      "Jiang Z",
-      "Yang J",
-      "Wang D",
-      "Liu F",
-      "Li H",
-      "Cui Y",
-      "Tian W",
-      "Lou F",
-      "Zhang J",
-      "Cao F"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43211226/",
-    "doi": "doi: 10.1016/j.phymed.2026.159048",
-    "categories": [],
-    "keywords_matched": [
-      "\\bFerroptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43211222",
-    "title": "Polygonum cuspidatum rhizome-derived extracellular vesicle-like nanoparticle preparations attenuate Pseudomonas aeruginosa-induced acute lung injury, accompanied by reduced JAK2/STAT3 phosphorylation and ferroptosis-associated stress.",
-    "authors": [
-      "Fan Y",
-      "Wan J",
-      "Yu D",
-      "Chen T",
-      "Wang W",
-      "Wan H",
-      "Yang J"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43211222/",
-    "doi": "doi: 10.1016/j.phymed.2026.159047",
-    "categories": [],
-    "keywords_matched": [
-      "\\bFerroptosis\\b"
-    ]
-  },
-  {
-    "id": "pmid:43211219",
-    "title": "Graded phosphate-rich PU-CeO(2) heterointerface sustains mitochondrial bioenergetics via Pi-Ca(2+)-AMPK signaling for bone regeneration.",
-    "authors": [
-      "Zhang J",
-      "Zhao Q",
-      "Tang J",
-      "Li L",
-      "Feng J",
-      "Li Y",
-      "You S",
-      "Yang F",
-      "Li X",
-      "Zuo Y"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43211219/",
-    "doi": "doi: 10.1016/j.biomaterials.2026.124848",
-    "categories": [],
-    "keywords_matched": [
-      "\\bAMPK\\b"
-    ]
-  },
-  {
-    "id": "pmid:43211216",
-    "title": "Surface-active phenolated lignin nanoparticles mitigate smoke-induced pulmonary oxidative injury through upstream ROS interception.",
-    "authors": [
-      "Liu X",
-      "Shu B",
-      "Liu R",
-      "Pan J",
-      "Shi Z",
-      "Li M",
-      "Hao X",
-      "Peng F"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43211216/",
-    "doi": "doi: 10.1016/j.biomaterials.2026.124852",
-    "categories": [],
-    "keywords_matched": [
-      "\\bROS\\b"
-    ]
-  },
-  {
-    "id": "pmid:43211205",
-    "title": "Arecoline induces senescence and fibroblast activation in buccal mucosal fibroblasts in vitro: Attenuation by dasatinib and quercetin.",
-    "authors": [
-      "Zhang M",
-      "Liu S",
-      "Xie Y",
-      "Mao S",
-      "Xie S",
-      "Xu M",
-      "Xie H"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43211205/",
-    "doi": "doi: 10.1016/j.archoralbio.2026.106834",
-    "categories": [],
-    "keywords_matched": [
-      "\\bSenescence\\b"
     ]
   },
   {
@@ -1369,27 +1370,6 @@
     "keywords_matched": [
       "\\b(?:aging|ageing)\\b",
       "\\b(?:aging|ageing)\\b"
-    ]
-  },
-  {
-    "id": "pmid:43210170",
-    "title": "Programmed Cell Death-Related Gene Expression and Cataract Risk: An Integrative Mendelian Randomization and Colocalization Analysis.",
-    "authors": [
-      "Huang Y",
-      "Liu M",
-      "Lin M",
-      "Lu F",
-      "Hu L"
-    ],
-    "summary": "",
-    "published": "2026-12-01T00:00:00+00:00",
-    "updated": null,
-    "source": "PubMed",
-    "link": "https://pubmed.ncbi.nlm.nih.gov/43210170/",
-    "doi": "doi: 10.1167/tvst.15.12.24",
-    "categories": [],
-    "keywords_matched": [
-      "\\bCell\\ death\\b"
     ]
   },
   {
